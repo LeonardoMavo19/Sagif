@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Aquí puedes añadir utilidades personalizadas o importar estilos adicionales.
+	El archivo se usa por Vite cuando compilas Tailwind. */
